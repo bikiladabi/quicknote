@@ -1,0 +1,11 @@
+#!/bin/bash
+echo
+echo "============================================================"
+echo "QuickNote CLI installed successfully!"
+echo
+echo "Optional dependency for Google Drive sync:"
+echo "  - rclone (install with: sudo apt install rclone)"
+echo
+echo "You can run QuickNote using the command:"
+echo "  quicknote"
+echo "============================================================"
